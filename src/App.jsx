@@ -3,6 +3,7 @@ import './App.css'
 import EducationDetails from './components/educationDetails'
 import PersonalDetails from './components/personalDetails'
 import WorkExperience from './components/workExperience'
+import DisplayResume from './components/displayResume'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,6 +16,8 @@ function App() {
       <PersonalDetails/>
       <WorkExperience/>
     </div>
+
+    <DisplayResume/>
 
     </>
   )

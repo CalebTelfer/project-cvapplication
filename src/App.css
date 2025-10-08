@@ -4,9 +4,10 @@ html, body, #root {
     padding: 0;
   }
 
-  h1, h2{
+  h1, h2, h3{
     color: rgb(255, 255, 255);
     padding: 1rem;
+    margin: 0;
   }
 
 #root {
@@ -15,13 +16,15 @@ html, body, #root {
 
     display: flex;
     align-items: center;
+    justify-content: center;
+    gap: 3rem;
 }
 
 .appContainer {
     background-color: rgb(116, 170, 218);
     max-width: 1600px;
     border-radius: 0.5rem;
-    margin: 3rem;
+    padding: 1rem;
 }
 
 .fully-centered {
