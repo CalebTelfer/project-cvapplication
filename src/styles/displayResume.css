@@ -12,7 +12,6 @@
 .flex-col {
     display: flex;
     flex-direction: column;
-    align-items: center;
 }
 
 
@@ -22,4 +21,17 @@
 
 .underline {
     border-bottom: 5px solid rgb(255, 191, 191);
+}
+
+.topline {
+    border-top: 5px solid rgb(255, 191, 191);
+}
+
+.flex-center {
+    align-items: center;
+    justify-content: center;
+}
+
+.self-left {
+    align-self: flex-start;
 }
