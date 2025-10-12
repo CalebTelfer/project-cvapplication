@@ -1,0 +1,14 @@
+.popupContainer {
+    position: absolute;
+    z-index: 49124;
+    background-color: rgb(209, 131, 131);
+    border: 5px solid white;
+    border-radius: 5px;
+    padding: 2rem;
+}
+
+#details {
+    min-height: 4rem;
+    width: 24rem;
+    max-width: 24rem;
+}

@@ -17,7 +17,7 @@ function DisplayResume() {
 
 
 
-            <div className='flex-col'>
+            <div className='flex-col' style={{padding: "2rem 0"}}>
                 <h2 className='topline underline'>Work Experience</h2>
 
                 <ResumeDataBlock duration="Jun 2024 - March 2025" entry="Company" desc="Job duties included doing this, doing a bit of that, and some more of this, and that."/>
