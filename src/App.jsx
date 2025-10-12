@@ -4,13 +4,19 @@ import DisplayResume from './components/displayResume'
 import InputDetails from './components/inputDetails'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [resumeData, setResumeData] = useState({
+    fullName: "",
+    email: "",
+    phone: "",
+    workEntries: [],
+    eduEntries: []
+  });
 
   return (
     <>
-    <InputDetails/>
+    <InputDetails resumeData={resumeData} setResumeData={setResumeData}/>
 
-    <DisplayResume/>
+    <DisplayResume fullName={resumeData.fullName} email={resumeData.email} phone={resumeData.phone} workEntries={resumeData.workEntries} eduEntries={resumeData.eduEntries}/>
 
     </>
   )
